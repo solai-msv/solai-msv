@@ -1,55 +1,71 @@
-<!-- Greeting -->
-# Hey there! 👋😄
+# Hey there! 👋 I'm Solai
 
-<!-- Introduction -->
-I'm **Solai**, an **AI Enthusiast** passionate about solving **real-world problems** 🌍 through intelligent systems and creative technology.
+**AI Engineer** building intelligent systems at the intersection of **LLMs**, **multi-agent frameworks**, and **real-world deployment**.
 
-<!-- Badges -->
-[![GitHub](https://img.shields.io/badge/GitHub-333?style=flat&logo=github&logoColor=white)](https://github.com/solai-msv)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/solaivenkatesan)
+[![GitHub](https://img.shields.io/badge/GitHub-solai--msv-333?style=flat-square&logo=github&logoColor=white)](https://github.com/solai-msv)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-solaivenkatesan-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/solaivenkatesan)
 
 ---
 
 ### 🚀 What I'm Working On
-- Expanding my knowledge in **Machine Learning** and **AI deployment**  
-- Diving into **Full Stack development**  
-- Exploring **image synthesis** and **LLMs**  
-- Applying what I learn to build impactful, scalable solutions  
+
+- Designing **multi-agent pipelines** with LangChain, LangGraph, and Google A2A SDK
+- Exploring **Claude Code** for agentic coding workflows and AI-assisted development
+- Deploying **LLM-powered applications** to production on AWS and Azure
+- Building with **image synthesis** models and fine-tuning open-source LLMs
+- Expanding into **full stack development** to ship end-to-end AI products
 
 ---
 
 ### 📚 Currently Learning
-- **GPU Programming Specialization** – [Coursera Program](https://www.coursera.org/programs/capgemini-learning-program-71mtd/specializations/gpu-programming)  
-- **German Language – B2 Level**
 
-### Languages and Tools: <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
-<p> 
- <!-- icons -->
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/python/python-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/numpy/numpy-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/pytorch/pytorch-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/jupyter/jupyter-ar21.svg"></code>
-  <code><img width="5%" src="https://www.vectorlogo.zone/logos/usepanda/usepanda-icon.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/mysql/mysql-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-ar21.svg"></code>
-  <code><img width="5%" src="https://www.vectorlogo.zone/logos/r-project/r-project-icon.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/docker/docker-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-ar21.svg"></code>
-  <code><img width="5%" src="https://www.vectorlogo.zone/logos/typescriptlang/typescriptlang-icon.svg"></code>
-  <code><a href = "https://www.jetbrains.com/pycharm/"><img height="40" src="https://resources.jetbrains.com/storage/products/pycharm/img/meta/pycharm_logo_300x300.png"></a></code>
-</p>
-
-### 💬 Let’s Connect
-I’m always open to collaborating on exciting **AI** or **ML projects**, or just chatting about tech, research, and innovation.  
-Reach out via [LinkedIn](https://www.linkedin.com/in/solaivenkatesan) or check out my work on [Github](https://github.com/solai-msv), [Old GitHub](https://github.com/msv19).
+- **German Language – B2 Level** 🇩🇪
 
 ---
 
-<h4 align="center">✨ Thanks for visiting! Stay curious & keep building! 😇</h4>
+### 🛠️ Languages & Tools
 
-<!---
-solai-msv/solai-msv is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
---->
+**ML / AI**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Google A2A](https://img.shields.io/badge/Google%20A2A%20SDK-4285F4?style=flat-square&logo=google&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**Data & Databases**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+
+**Cloud & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Dev Tools**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)
+
+---
+
+
+
+### 💬 Let's Connect
+
+Open to collaborating on **AI / ML projects**, agentic systems, or anything at the frontier of applied AI.
+Reach out on [LinkedIn](https://www.linkedin.com/in/solaivenkatesan) or explore my work on [GitHub](https://github.com/solai-msv).
+Earlier projects from before I lost account access live on my [archived GitHub](https://github.com/msv19).
+
+---
+
+<p align="center">✨ Stay curious & keep building 😇</p>
